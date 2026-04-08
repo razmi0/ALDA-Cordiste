@@ -1,0 +1,25 @@
+---
+import Hero from "../components/Hero.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Service from "../components/Service.astro";
+import Partners from "../components/Partners.astro";
+import WhyChoose from "../components/WhyChoose.astro";
+import Realisations from "../components/Realisations.astro";
+import Contact from "../components/Contact.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<BaseLayout
+    title="A L'ABORD D'ARBRE - Vijay Le Blanc | Elagage & Travaux en Hauteur"
+    description="Expert en elagage et travaux sur cordes. Batiment urbain, couverture, facade, industriel. Intervention rapide et professionnelle.">
+    <Hero />
+    <Service />
+    <Partners />
+    <WhyChoose />
+    <Realisations />
+    <Contact />
+    <Footer />
+    <script>
+        import "../scripts/main.js";
+    </script>
+</BaseLayout>

@@ -1,0 +1,28 @@
+---
+import { Image } from "astro:assets";
+import { brandImages, footerLinks } from "../data/site";
+---
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <Image
+                    src={brandImages.footerLogo}
+                    alt="A L'ABORD D'ARBRE Logo"
+                    class="footer-logo"
+                    widths={[80, 120, 160]}
+                    sizes="80px"
+                    loading="lazy"
+                />
+                <p>Vijay Le Blanc - Expert en travaux en hauteur</p>
+            </div>
+            <div class="footer-links">
+                {footerLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; {new Date().getFullYear()} A L'ABORD D'ARBRE - Vijay Le Blanc. Tous droits reserves.</p>
+        </div>
+    </div>
+</footer>

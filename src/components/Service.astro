@@ -1,0 +1,28 @@
+---
+import { services } from "../data/site";
+---
+
+<section class="services" id="services">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Expertise</span>
+            <h2 class="section-title">Mes prestations</h2>
+            <p class="section-subtitle">Des solutions sur-mesure pour tous vos travaux en hauteur</p>
+        </div>
+
+        <div class="services-grid">
+            {
+                services.map((service) => (
+                    <div class="service-card">
+                        <div class="service-icon">{service.icon}</div>
+                        <h3 class="service-title">{service.title}</h3>
+                        <p class="service-description">{service.description}</p>
+                        <ul class="service-list">
+                            {service.items.map((item) => <li>{item}</li>)}
+                        </ul>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>

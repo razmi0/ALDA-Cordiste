@@ -1,0 +1,18 @@
+{
+  "name": "alda-cordiste",
+  "version": "1.0.0",
+  "description": "Site vitrine Astro pour A L'ABORD D'ARBRE",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.2",
+    "@astrojs/vercel": "^10.0.4",
+    "astro": "^6.1.4",
+    "resend": "^6.10.0"
+  }
+}

@@ -1,0 +1,47 @@
+---
+import { Image } from "astro:assets";
+import { brandImages } from "../data/site";
+
+const featurePills = ["✓ Devis gratuit", "✓ Intervention rapide", "✓ Assure & certifie"];
+---
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <Image
+            src={brandImages.heroLogo}
+            alt="A L'ABORD D'ARBRE Logo"
+            class="hero-logo"
+            loading="eager"
+            fetchpriority="high"
+            widths={[120, 180, 240, 320]}
+            sizes="(max-width: 768px) 100px, 140px"
+        />
+        <h1 class="hero-title">
+            <span class="brand">A L'ABORD D'ARBRE</span>
+            <span class="tagline">Travaux en hauteur & Elagage professionnel</span>
+        </h1>
+        <p class="hero-subtitle">Vijay Le Blanc - Artisan cordiste</p>
+        <p class="hero-description">
+            Intervention sur tous types de chantiers : batiment urbain, couverture, facade, elagage, industriel
+        </p>
+        <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Demander un devis</a>
+            <a href="tel:+33671340707" class="btn btn-secondary">
+                <span class="phone-icon">📞</span>
+                Appeler directement
+            </a>
+        </div>
+        <div class="hero-features">
+            {
+                featurePills.map((feature) => (
+                    <div class="feature-pill">{feature}</div>
+                ))
+            }
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <div class="mouse"></div>
+        <span>Decouvrir</span>
+    </div>
+</section>

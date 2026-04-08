@@ -1,0 +1,35 @@
+---
+import { getImage } from "astro:assets";
+import { advantages, brandImages } from "../data/site";
+
+const watermark = await getImage({
+  src: brandImages.logoBackground,
+  widths: [800, 1200],
+  format: "webp",
+});
+---
+
+<section class="why-choose" style={`--why-choose-bg-image: url('${watermark.src}')`}>
+    <div class="why-choose-background" aria-hidden="true"></div>
+    <div class="container">
+        <div class="why-choose-content">
+            <div class="why-choose-text">
+                <span class="section-label">Garanties</span>
+                <h2 class="section-title">Pourquoi A L'ABORD D'ARBRE ?</h2>
+                <div class="advantages">
+                    {
+                        advantages.map((advantage) => (
+                            <div class="advantage">
+                                <div class="advantage-icon">{advantage.icon}</div>
+                                <div class="advantage-content">
+                                    <h3>{advantage.title}</h3>
+                                    <p>{advantage.description}</p>
+                                </div>
+                            </div>
+                        ))
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

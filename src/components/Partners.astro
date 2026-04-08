@@ -1,0 +1,33 @@
+---
+import { partners } from "../data/site";
+---
+
+<section class="partners">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Reseau</span>
+            <h2 class="section-title">Nos partenaires</h2>
+            <p class="section-subtitle">Nous travaillons avec des professionnels de confiance</p>
+        </div>
+
+        <div class="partners-grid">
+            {
+                partners.map((partner) =>
+                    "href" in partner && partner.href ? (
+                        <a href={partner.href} target="_blank" rel="noopener" class="partner-card">
+                            <div class="partner-icon">{partner.icon}</div>
+                            <h3 class="partner-name">{partner.name}</h3>
+                            <p class="partner-specialty">{partner.specialty}</p>
+                        </a>
+                    ) : (
+                        <div class="partner-card">
+                            <div class="partner-icon">{partner.icon}</div>
+                            <h3 class="partner-name">{partner.name}</h3>
+                            <p class="partner-specialty">{partner.specialty}</p>
+                        </div>
+                    ),
+                )
+            }
+        </div>
+    </div>
+</section>

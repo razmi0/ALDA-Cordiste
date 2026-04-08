@@ -1,0 +1,30 @@
+---
+import { Image } from "astro:assets";
+import { realisations } from "../data/site";
+---
+
+<section class="realisations" id="realisations">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Portfolio</span>
+            <h2 class="section-title">Nos realisations</h2>
+            <p class="section-subtitle">Un apercu de notre savoir-faire en images</p>
+        </div>
+
+        <div class="gallery-grid">
+            {
+                realisations.map((item) => (
+                    <div class="gallery-item">
+                        <Image
+                            src={item.src}
+                            alt={item.alt}
+                            loading="lazy"
+                            widths={[480, 720, 1080]}
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        />
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>
