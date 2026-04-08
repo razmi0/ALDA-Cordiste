@@ -24,10 +24,10 @@ export const server = {
                     from: fromEmail,
                     to: [toEmail],
                     replyTo: email,
-                    subject: `Nouvelle demande depuis Alabordarbre - ${name}`,
+                    subject: `Nouvelle demande depuis Alabordarbre-Cordiste - ${name}`,
                     html: `
             <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937;">
-              <h2 style="margin-bottom: 12px;">Nouvelle demande depuis Alabordarbre</h2>
+              <h2 style="margin-bottom: 12px;">Nouvelle demande depuis Alabordarbre-Cordiste</h2>
               <table style="border-collapse: collapse; width: 100%;">
                 <tr><td style="padding: 8px; border: 1px solid #e5e7eb;"><strong>Nom</strong></td><td style="padding: 8px; border: 1px solid #e5e7eb;">${name}</td></tr>
                 <tr><td style="padding: 8px; border: 1px solid #e5e7eb;"><strong>Email</strong></td><td style="padding: 8px; border: 1px solid #e5e7eb;">${email}</td></tr>
